@@ -1,7 +1,0 @@
-``O Objetivo é que façamos uma simulação de ataque usando bruteforce e um Kali. Mais especificamente, usaremos a ferramenta medusa para trabalhar. 
-``
-### Tipos de autenticação: 
-1. Autenticação *Statless*: Autenticalção statless é uma autenticação sem estado. é um modelo onde cada requisição enviada a um servidor, vai carregar consigo todas as informações necessárias para validar essa autenticação (permitindo que os dados sejam comprometidos, e o atacante bypasse essa etapa). HTTP Basic AF, por exemplo, envia sempre o usuário e senha para que sejam feito as autenticações. Isso acontece pq o servidor não armazena os dados dos usuários, por isso ele precisa sempre autenticar novamente 
-2. Autenticação *Stateful:* Nesse modelo o usuário vai fazer o login uma unica vez. depois de autorizado, o servidor vai enviar um identificador (cookie) que vai ser enviado em todas as requisições no lugar do login e senha.  
-3. Autenticação *federada:* A autenticação federada é quando o processo de autenticação é "terceirizada", no sentido de que outra entidade é responsável por fazer a sua validação de acesso (como o google, facebook, github, etc.). Adotar esse tipo de autenticação, para provedores menores, é uma grande saida, visto que o poder computacional da google é muito maior que o dele e a possibilidade de erro é muito menor. 
-4. 
